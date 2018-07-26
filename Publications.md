@@ -3,7 +3,7 @@ for Software & Systems Engineering (ISSE)](http://www.isse.de) in the
 context of model-based safety analysis with S#.
 
 ## 2018
-- Leupolz, J.: __Probabilistic Safety Analysis of Executable Models__. PhD thesis. To appear, 2018 ([Evaluation results and proofs)](https://github.com/isse-augsburg/ssharp/blob/evaluations-2018-Mar-thesis-leupolz/Benchmark/EvaluationResultsAndDetailedProofs.7z)
+- [Leupolz, J.: __Probabilistic Safety Analysis of Executable Models__. PhD thesis. OPUS Augsburg, 2018](https://nbn-resolving.org/urn:nbn:de:bvb:384-opus4-386857) ([Evaluation results and proofs)](https://github.com/isse-augsburg/ssharp/blob/evaluations-2018-Mar-thesis-leupolz/Benchmark/EvaluationResultsAndDetailedProofs.7z)
 
 
     _Abstract_: 
